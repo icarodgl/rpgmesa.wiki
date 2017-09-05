@@ -24,7 +24,7 @@ escrever os motivos, necessidades e benefícios do projeto.
 descrever os personas de tal forma que descreva as necessidades do usuário pelo sistema.
 
 ## 3	Minimundo 
-descrição breve sobre o sistema 
+O sistema deve auxiliar os jogadores de RPG jogar partidas online com o 
 
 ## 4	Requisitos de Usuários
 ### 4.1	Requisitos Funcionais (Histórias de Usuário)
@@ -36,13 +36,13 @@ descrição breve sobre o sistema
 
 ### 4.2	Requisitos Não Funcionais
 | ID | Categoria| Descrição |MosCoW | Estimativa Planejada | Estimativa Real|Pronto?| Sprint|Histórias relacionadas |
-| --- | --- | --- | --- | --- |--- |--- |--- |--- |
+| --- | -------------- | --- | --- | --- |--- |--- |--- |--- |
 | RNF01 |Facilidade de Operação |  A entrada de dados de efetuar locação pelo atendente deverá ser realizada em no máximo 30 segundos | Must | 2 | 5| Sim| 10|RF01|
 | RNF02 | Eficiência de Tempo | O tempo de resposta de efetuar locação dever ser de no máximo 2 segundos a partir da entrada correta de dados | Should | 3 | ?| Não| -|RF01 e RF02|
 
 ### 4.3	Regras de Negócio
 | ID | Descrição | MosCoW | Estimativa Planejada| Estimativa Real| Pronto?| Sprint|Histórias relacionadas |
-| --- | --- | --- | --- | --- | --- | --- | --- |
+| --- | ------------------- | --- | --- | --- | --- | --- | --- |
 | RN01 | Uma reserva expira quando passadas mais do que 24h de sua comunicação para o cliente. | Must |1|5|Sim|2|RF01|
 | RN02 | Clientes em atraso não podem efetuar nem locações nem reservas. | Should |10|5|Sim|2|RF02|
 |RF02 | Eu, como mestre, posso criar monstros no jogo. | Must
