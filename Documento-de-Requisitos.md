@@ -17,33 +17,36 @@ Trabalho desenvolvido durante as disciplinas de:
 #Gerência de Requisitos
 
 ## 1	Motivação e Propósito do Sistema 
--> POO2 escrever os motivos, necessidades e benefícios do projeto. 
+O RPG de mesa foi projetado para auxiliar os jogadores de RPG de mesa a jogarem com seus amigos sem a necessidade de se encontrar em um lugar físico, pois as seções de RPG costumam durar horas e são marcadas com certa frequência tendo problemas com os encontros. O sistema torna o jogo mais fluido e interativo mesmo com a distancia entre os usuários.
 
 ## 2	Personas
-descrever os personas de tal forma que descreva as necessidades do usuário pelo sistema.
 
-## 3	Minimundo 
--> POO2 O sistema deve auxiliar os jogadores de RPG jogar partidas online com o 
+* Mestres, são os usuários que narram a história e controlam os acontecimentos do jogo.
+* Jogadores, são usuários que possuem um personagem e só podem decidir as ações do mesmo.
+* NPCs, são personagens controlados pelo mestre.
+## 3	Minimundo  
+O sistema deve auxiliar os jogadores de RPG jogar partidas online permitindo os jogadores a salvar suas fichas de personagens (nome, descrição, raça , status, ataques), a interação entre os jogadores e o jogo deve ser ditada pelo mestre onde ele decide monstros (que possuem fichas de personagens) e cenários que são imagens disponibilizadas e visualizadas por todos. Ao encontrar um inimigo o mestre permite aos jogadores que façam suas ações que serão validadas por dados jogados por eles. O jogo deve mostrar os cenários já cadastrados a uma história dando a possibilidade do mestre percorre por eles de acordo com as decisões dos jogadores.
 
 ## 4	Requisitos de Usuários
 ### 4.1	Requisitos Funcionais (Histórias de Usuário)
--> POO2
+> POO2
+
 | ID | Categoria| História de Usuário | MosCoW| Estimativa | Real| Pronto?| Sprint|
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | RF01 | Categoria X |EU, COMO  **QUEM**, QUERO/GOSTARIA/DEVO/POSSO **O QUE**, PARA QUE/DE/PARA **PORQUE/RESULTADO**.| Must| 2 | ? | Não | -|
-|RF02 | Mestre|Eu, como mestre, posso criar monstros no jogo. | Must |2|?|Não|-|
-|RF03 | Mestre|Eu, como mestre, posso recompensar jogadores. | Must|1|?|Não|-|
-|RF04 | Mestre|Eu, como mestre, posso consultar as fichas dos jogadores.| Must|1|?|Não|-|
-|RF05 | Jogador|Eu, como jogador, posso criar meu personagem.| Must|2|?|Não|-|
-|RF06 | Jogador|Eu, como jogador, posso cadastrar a ficha do meu personagem.| Must|1|?|Não|-|
-|RF07 | Jogador|Eu, como jogador, preciso visualizar o cenário que o mestre selecionou.| Must|5|?|Não|-|
-|RF08 | Jogador|Eu, como jogador, posso escolher o monstro a ser atacado.| Must|5|?|Não|-|
+|RF02 | Mestre|Eu, como mestre, posso criar monstros no jogo para tonar a história mais ludica. | Must |2|?|Não|-|
+|RF03 | Mestre|Eu, como mestre, posso recompensar jogadores para que eles possam evoluir no jogo. | Must|1|?|Não|-|
+|RF04 | Mestre|Eu, como mestre, posso consultar as fichas dos jogadores para avaliar suas ações.| Must|1|?|Não|-|
+|RF05 | Jogador|Eu, como jogador, posso criar meu personagem para usar em um jogo.| Must|2|?|Não|-|
+|RF06 | Jogador|Eu, como jogador, posso cadastrar a ficha do meu personagem para caracterizar o meu personagem.| Must|1|?|Não|-|
+|RF07 | Jogador|Eu, como jogador, preciso visualizar o cenário que o mestre selecionou para interagir com o jogo.| Must|5|?|Não|-|
+|RF08 | Jogador|Eu, como jogador, posso escolher o inimigo a ser atacado para interagir com o jogo.| Must|5|?|Não|-|
 |RF09 | Jogador|Eu, como jogador, preciso rodar um dado pra validar a minha ação.| Must|1|?|Não|-|
 |RF20 | Cenário|Um cenário pré cadastrada fica disponível para outros mestres. |Would|1|?|Não|-|
-|RF21 | O mestre pode selecionar e cadastrar novas versões do jogo. | Would|5|?|Não|-|
-|RF22 | As fichas cadastradas devem ser disponibilizadas a outros jogadores |Would|1|?|Não|-|
-|RF23 | O sistema permite sons ambientes que mudam de acordo com o cenário. |Would|2|?|Não|-|
-|RF24 | O sistema permite sons para ações determinadas. |Would|2|?|Não|-|
+|RF21 || O mestre pode selecionar e cadastrar novas versões do jogo. | Would|5|?|Não|-|
+|RF22 || As fichas cadastradas devem ser disponibilizadas a outros jogadores |Would|1|?|Não|-|
+|RF23 || O sistema permite sons ambientes que mudam de acordo com o cenário. |Would|2|?|Não|-|
+|RF24 || O sistema permite sons para ações determinadas. |Would|2|?|Não|-|
 
 ### 4.2	Requisitos Não Funcionais
 | ID |Categoria| Descrição   |    MosCoW | Estimativa Planejada | Estimativa Real|Pronto?| Sprint|Histórias relacionadas |
