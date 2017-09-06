@@ -1,4 +1,4 @@
-# TRABALHO INTEGRADO: Título do trabalho
+# TRABALHO INTEGRADO: RPG de Mesa
 
 Trabalho desenvolvido durante as disciplinas de:
 - Banco de Dados 2, 
@@ -8,9 +8,8 @@ Trabalho desenvolvido durante as disciplinas de:
 
 
 **INTEGRANTES DO GRUPO:** 
-- Nome integrante 1
-- Nome integrante 2<br>
-
+- Eduardo Couto Rodrigues
+- Ícaro Duarte Gavazza Lima
         
 # Sumário
 
@@ -18,17 +17,17 @@ Trabalho desenvolvido durante as disciplinas de:
 #Gerência de Requisitos
 
 ## 1	Motivação e Propósito do Sistema 
-escrever os motivos, necessidades e benefícios do projeto.
+-> POO2 escrever os motivos, necessidades e benefícios do projeto. 
 
 ## 2	Personas
 descrever os personas de tal forma que descreva as necessidades do usuário pelo sistema.
 
 ## 3	Minimundo 
-O sistema deve auxiliar os jogadores de RPG jogar partidas online com o 
+-> POO2 O sistema deve auxiliar os jogadores de RPG jogar partidas online com o 
 
 ## 4	Requisitos de Usuários
 ### 4.1	Requisitos Funcionais (Histórias de Usuário)
-
+-> POO2
 | ID | Categoria| História de Usuário | MosCoW| Estimativa | Real| Pronto?| Sprint|
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | RF01 | Categoria X |EU, COMO  **QUEM**, QUERO/GOSTARIA/DEVO/POSSO **O QUE**, PARA QUE/DE/PARA **PORQUE/RESULTADO**.| Must| 2 | ? | Não | -|
