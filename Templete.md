@@ -29,35 +29,35 @@ O sistema deve auxiliar os jogadores de RPG jogar partidas online com o
 ## 4	Requisitos de Usuários
 ### 4.1	Requisitos Funcionais (Histórias de Usuário)
 
-| ID | Categoria| História de Usuário| Importância | MosCoW| Estimativa | Real| Pronto?| Sprint|
-| --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| RF01 | Categoria X |EU, COMO  **QUEM**, QUERO/GOSTARIA/DEVO/POSSO **O QUE**, PARA QUE/DE/PARA **PORQUE/RESULTADO**. |10| Must| 2 | ? | Não | -|
-| RF02 | Acesso os dados |EU, COMO cliente, POSSO acessar o acerto da locadora PARA QUE consiga ver os filmes disponíveis antes de sair de casa.| 80| Should | 3 |5| Sim| 1|
+| ID | Categoria| História de Usuário | MosCoW| Estimativa | Real| Pronto?| Sprint|
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| RF01 | Categoria X |EU, COMO  **QUEM**, QUERO/GOSTARIA/DEVO/POSSO **O QUE**, PARA QUE/DE/PARA **PORQUE/RESULTADO**.| Must| 2 | ? | Não | -|
+|RF02 | Mestre|Eu, como mestre, posso criar monstros no jogo. | Must |2|?|Não|-|
+|RF03 | Mestre|Eu, como mestre, posso recompensar jogadores. | Must|1|?|Não|-|
+|RF04 | Mestre|Eu, como mestre, posso consultar as fichas dos jogadores.| Must|1|?|Não|-|
+|RF05 | Jogador|Eu, como jogador, posso criar meu personagem.| Must|2|?|Não|-|
+|RF06 | Jogador|Eu, como jogador, posso cadastrar a ficha do meu personagem.| Must|1|?|Não|-|
+|RF07 | Jogador|Eu, como jogador, preciso visualizar o cenário que o mestre selecionou.| Must|5|?|Não|-|
+|RF08 | Jogador|Eu, como jogador, posso escolher o monstro a ser atacado.| Must|5|?|Não|-|
+|RF09 | Jogador|Eu, como jogador, preciso rodar um dado pra validar a minha ação.| Must|1|?|Não|-|
+|RF20 | Cenário|Um cenário pré cadastrada fica disponível para outros mestres. |Would|1|?|Não|-|
+|RF21 | O mestre pode selecionar e cadastrar novas versões do jogo. | Would|5|?|Não|-|
+|RF22 | As fichas cadastradas devem ser disponibilizadas a outros jogadores |Would|1|?|Não|-|
+|RF23 | O sistema permite sons ambientes que mudam de acordo com o cenário. |Would|2|?|Não|-|
+|RF24 | O sistema permite sons para ações determinadas. |Would|2|?|Não|-|
 
 ### 4.2	Requisitos Não Funcionais
-| ID | Categoria| Descrição |MosCoW | Estimativa Planejada | Estimativa Real|Pronto?| Sprint|Histórias relacionadas |
-| --- | -------------- | --- | --- | --- |--- |--- |--- |--- |
+| ID |Categoria| Descrição   |    MosCoW | Estimativa Planejada | Estimativa Real|Pronto?| Sprint|Histórias relacionadas |
+| --- | ------ | ------------------------- | --- | --- |--- |--- |--- |--- |
 | RNF01 |Facilidade de Operação |  A entrada de dados de efetuar locação pelo atendente deverá ser realizada em no máximo 30 segundos | Must | 2 | 5| Sim| 10|RF01|
 | RNF02 | Eficiência de Tempo | O tempo de resposta de efetuar locação dever ser de no máximo 2 segundos a partir da entrada correta de dados | Should | 3 | ?| Não| -|RF01 e RF02|
+
 
 ### 4.3	Regras de Negócio
 | ID | Descrição | MosCoW | Estimativa Planejada| Estimativa Real| Pronto?| Sprint|Histórias relacionadas |
 | --- | ------------------- | --- | --- | --- | --- | --- | --- |
 | RN01 | Uma reserva expira quando passadas mais do que 24h de sua comunicação para o cliente. | Must |1|5|Sim|2|RF01|
 | RN02 | Clientes em atraso não podem efetuar nem locações nem reservas. | Should |10|5|Sim|2|RF02|
-|RF02 | Eu, como mestre, posso criar monstros no jogo. | Must
-|RF03 | Eu, como mestre, posso recompensar jogadores. | Must
-|RF04 | Eu, como mestre, posso consultar as fichas dos jogadores.| Must
-|RF05 | Eu, como jogador, posso criar meu personagem.| Must
-|RF06 | Eu, como jogador, posso controlar a ficha do meu personagem.| Must
-|RF07 | Eu, como jogador, preciso visualizar o cenário que o mestre selecionou.| Must
-|RF08 | Eu, como jogador, posso escolher o monstro a ser atacado.| Must
-|RF09 | Eu, como jogador, preciso rodar um dado pra validar a minha ação.| Must
-|RF20 | Um cenário pré cadastrada fica disponível para outros mestres. |Would
-|RF21 | O mestre pode selecionar e cadastrar novas versões do jogo. | Would
-|RF22 | As fichas cadastradas devem ser disponibilizadas a outros jogadores |Would
-|RF23 | O sistema permite sons abientes que mudam de acordo com o senário. |Would
-|RF24 | O sistema permite sons para ações determinadas. |Would
 
 # Desenvolvimento do Sistema
 ## 1.    Análise de Sistemas:
